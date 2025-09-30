@@ -1,0 +1,6 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+# Add any other libraries you use, like:
+# requests
+# python-dotenv
